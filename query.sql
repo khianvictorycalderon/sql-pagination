@@ -43,3 +43,18 @@ INSERT INTO users (name) VALUES
     ('Mark Angelo Cruz'),
     ('Leah Santos'),
     ('Ethan Garcia');
+
+-- Selecting the first 10 (Page 1)
+SELECT name FROM users
+ORDER BY name ASC
+LIMIT 10 OFFSET 0;
+
+-- Selecting the second 10 (Page 2)
+SELECT name FROM users
+ORDER BY name ASC
+LIMIT 10 OFFSET 10;
+
+-- Selecting the last 10 (Page 3)
+SELECT name FROM users
+ORDER BY name ASC
+LIMIT 10 OFFSET 20;
