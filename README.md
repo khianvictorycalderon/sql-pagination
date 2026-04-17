@@ -1,14 +1,6 @@
 # SQL Pagination
 Useful for User Experience when there are too many data. (Don't forget ORDER BY to avoid random data).
 
-## Previews
-
-MySQL Preview
-![MySQL Preview](mysql_preview.png)
-
-PostgreSQL Preview
-![PostgreSQL Preview](postgresql_preview.png)
-
 ## Prerequisites
 - PHPMyAdmin (Usually with XAMPP, for MySQL)
 - PostgreSQL Server (Local, for PostgreSQL)
